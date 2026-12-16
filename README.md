@@ -37,3 +37,7 @@ This project analyzes pizza sales data using SQL and Microsoft Excel. The dashbo
 Monika Mengawade
 
 Aspiring Data Analyst | SQL | Microsoft Excel
+
+## Dashboard Preview
+![Pizza Sales Dashboard]
+(Pizza_Sales_Dashboard.png)

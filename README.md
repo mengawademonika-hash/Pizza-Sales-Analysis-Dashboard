@@ -39,5 +39,4 @@ Monika Mengawade
 Aspiring Data Analyst | SQL | Microsoft Excel
 
 ## Dashboard Preview
-![Pizza Sales Dashboard]
-(Pizza_Sales_Dashboard.png)
+![Pizza Sales Dashboard](Pizza_Sales_Dashboard.png)
